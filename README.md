@@ -4,6 +4,18 @@
 
 ![Docket in 30 seconds: a task with a screenshot, Start, the agent works the queue, asks a question, and reports back](media/guide/demo.gif)
 
+## Multiple AI accounts and logins, with an account switcher
+
+Use several Claude, Codex and GitHub Copilot accounts in VS Code without logging out: each project keeps its own login, you switch it from the status bar, and **Logins & Usage** shows how much each account has left.
+
+![Multiple Claude logins: add a Work login, then choose it for one project from the status bar](media/guide/claude-logins.gif)
+
+## Claude usage and limits
+
+The 5-hour session and the weekly limit of your Claude account show at the bottom of the window, with the reset times on hover. When an agent reaches its usage limit, Docket shows when it ends, and the queue carries on after the reset.
+
+## About this repository
+
 This repository is where you report problems, suggest ideas and follow releases. It holds no source code: Docket is proprietary software by Polestar Tech Consultancy LLP.
 
 ## Install
