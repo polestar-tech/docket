@@ -1,8 +1,8 @@
 # Docket
 
-**A task queue for AI coding agents in VS Code.** Write tasks with screenshots and files, queue the ones you want done, and send the queue to Claude Code, GitHub Copilot, Cursor, Codex, Gemini CLI, Qwen Code, OpenCode, GitHub Copilot CLI or the Cursor CLI. The agent works through them one at a time and reports back on each. Tasks can also come in from your Notion database or your Jira project. Or chat with Claude Code and Codex in a panel of their own, with images, files and their questions answered in one click.
+**Use your work, personal and client AI accounts in one VS Code.** Each project keeps its own Claude, Codex or GitHub Copilot login, you always see how much each account has left, and an AI task manager works your queue on autopilot.
 
-![Docket in 30 seconds: a task with a screenshot, Start, the agent works the queue, asks a question, and reports back](media/guide/demo.gif)
+Free. Runs on your computer: no Docket account, no sign-up, no server. **[Install for VS Code](https://marketplace.visualstudio.com/items?itemName=polestar-tech.docket)** · **[Install for Cursor, Windsurf, VSCodium](https://open-vsx.org/extension/polestar-tech/docket)**
 
 ## Multiple AI accounts and logins, with an account switcher
 
@@ -14,9 +14,11 @@ Use several Claude, Codex and GitHub Copilot accounts in VS Code without logging
 
 The 5-hour session and the weekly limit of your Claude account show at the bottom of the window, with the reset times on hover. When an agent reaches its usage limit, Docket shows when it ends, and the queue carries on after the reset.
 
-## About this repository
+## AI task manager and Kanban board
 
-This repository is where you report problems, suggest ideas and follow releases. It holds no source code: Docket is proprietary software by Polestar Tech Consultancy LLP.
+Write tasks with screenshots and files, queue the ones you want done, and send the queue to Claude Code, GitHub Copilot, Cursor, Codex, Gemini CLI, Qwen Code, OpenCode, GitHub Copilot CLI or the Cursor CLI. The agent works through them one at a time and reports back on each. Tasks can also come in from Notion, Jira, GitHub, GitLab, Linear, Trello, ClickUp, Asana or monday.com. Or chat with Claude Code and Codex in a panel of their own, with images, files and their questions answered in one click.
+
+![Docket in 30 seconds: a task with a screenshot, Start, the agent works the queue, asks a question, and reports back](media/guide/demo.gif)
 
 ## Install
 
@@ -26,6 +28,10 @@ This repository is where you report problems, suggest ideas and follow releases.
 Install Docket only from these two stores. Copies from anywhere else are not authorised and may have been changed.
 
 Docket follows your editor's display language: English, French, German, Spanish, Italian, Portuguese (Brazil), Russian, Turkish, Japanese and Korean.
+
+## About this repository
+
+This repository is where you report problems, suggest ideas and follow releases. It holds no source code: Docket is proprietary software by Polestar Tech Consultancy LLP.
 
 ## Get help
 
@@ -92,6 +98,10 @@ Each version's changes are listed under [Releases](https://github.com/polestar-t
 ## Your privacy
 
 Docket keeps your tasks, plans and notes on your own computer and sends nothing to us. When you open an issue here, it is public: leave out private code, customer data, file paths you'd rather not share, and any keys or tokens.
+
+## Independent product
+
+Docket is an independent product by Polestar Tech Consultancy LLP. It is not affiliated with, endorsed by or sponsored by Anthropic. Claude and Claude Code are trademarks of Anthropic, PBC. All other product names and trademarks belong to their owners and are used only to say what Docket works with.
 
 ---
 
