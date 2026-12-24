@@ -14,7 +14,7 @@ body:
     attributes:
       label: Docket version
       description: "Command Palette → **Docket: About**, or the Extensions view."
-      placeholder: "0.8.2"
+      placeholder: "0.8.4"
     validations:
       required: true
 
